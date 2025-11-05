@@ -1,0 +1,1 @@
+{"version":3,"file":"errorDetails.d.ts","sourceRoot":"","sources":["../../../../../src/types/error/errorDetails.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,aAAa,EAAE,MAAM,SAAS,CAAC;AAE7C,MAAM,MAAM,YAAY,GAAG;IACzB;;OAEG;IACH,eAAe,EAAE,MAAM,CAAC;IAExB;;OAEG;IACH,gBAAgB,CAAC,EAAE,MAAM,CAAC;IAE1B;;OAEG;IACH,IAAI,CAAC,EAAE,aAAa,CAAC;CACtB,CAAC"}

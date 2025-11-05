@@ -1,0 +1,26 @@
+export declare enum Locale {
+    ar = "ar",
+    da_DK = "da-DK",
+    de_DE = "de-DE",
+    el = "el",
+    en_GB = "en-GB",
+    es_ES = "es-ES",
+    fi_FI = "fi-FI",
+    fil_PH = "fil-PH",
+    fr_FR = "fr-FR",
+    hi_IN = "hi-IN",
+    id_ID = "id-ID",
+    it_IT = "it-IT",
+    ja_JP = "ja-JP",
+    ms_MY = "ms-MY",
+    nb_NO = "nb-NO",
+    nl_NL = "nl-NL",
+    pt_PT = "pt-PT",
+    sv_SE = "sv-SE",
+    th_TH = "th-TH",
+    vi_VN = "vi-VN",
+    zh_CN = "zh-CN",
+    zh_HK = "zh-HK",
+    zh_TW = "zh-TW"
+}
+//# sourceMappingURL=locale.d.ts.map

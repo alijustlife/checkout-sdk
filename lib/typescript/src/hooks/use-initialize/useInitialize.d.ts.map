@@ -1,0 +1,1 @@
+{"version":3,"file":"useInitialize.d.ts","sourceRoot":"","sources":["../../../../../src/hooks/use-initialize/useInitialize.tsx"],"names":[],"mappings":"AACA,OAAO,KAAK,EAAE,qBAAqB,EAAE,cAAc,EAAE,MAAM,aAAa,CAAC;AAmBzE,KAAK,IAAI,GAAG;IACV,MAAM,EAAE,qBAAqB,CAAC;IAC9B,cAAc,CAAC,EAAE,cAAc,CAAC;CACjC,CAAC;AACF,eAAO,MAAM,aAAa,GAAI,4BAA4B,IAAI,SA0B7D,CAAC"}
